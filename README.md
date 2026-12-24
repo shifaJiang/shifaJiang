@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shifaJiang">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=5865F2&center=true&width=480&height=50&lines=Hello,+World!;AI+%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=5865F2&center=true&width=480&height=50&lines=Hello,+World!" alt="Typing SVG" />
 </a>
 
 <p>
@@ -15,11 +15,22 @@
 
 ## 👨‍💻 关于我
 
+<table>
+<tr>
+<td>
+
 嗨，你好，我是 shifaJiang，一名 **AI 全栈开发工程师**。
 
 &emsp;&emsp;热爱编程、数码与读书，也热爱计算机和 IT 互联网事业，希望成为一名优秀的 AI 全栈开发者。
 
 &emsp;&emsp;我们正在让这个世界变得更加美好，通过代码的重复使用和延展构建完美体系。
+
+</td>
+<td width="280" align="center">
+  <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/about.png" width="260" alt="about illustration" />
+</td>
+</tr>
+</table>
 
 ---
 
