@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/shifaJiang">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=5865F2&center=true&width=480&height=50&lines=Hello,+World!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=5865F2&center=true&width=480&height=50&lines=%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BC%80%E5%BF%83%E5%BF%83%E7%9A%84%E8%BF%87%E5%91%80%EF%BC%81%EF%BC%81%EF%BC%81;console.log%28%22Hello%2C%20World%22%29" alt="Typing SVG" />
 </a>
 
 </div>
@@ -63,27 +63,28 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=4" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" width="100%" alt="ms-rewards-automator" />
-      </picture>
+      <a href="https://github.com/shifaJiang/ms-rewards-automator"><strong>ms-rewards-automator</strong></a>
+      <br><br>
+      基于 Python 版「微软积分助手」迁移重构的 Electron + Vue 3 + TypeScript 桌面应用，一键自动完成 Microsoft Rewards 全部日常任务…
+      <br><br>
+      <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/dot-ts.svg" width="11" height="11" alt="TypeScript" /> TypeScript
     </td>
     <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=4" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" width="100%" alt="px-unit-converter" />
-      </picture>
+      <a href="https://github.com/shifaJiang/px-unit-converter"><strong>px-unit-converter</strong></a>
+      <br><br>
+      CSS 单位转换 VS Code 插件。在编辑器中快速将 px 转换为 rem、em、%、vw、vh，支持双向智能转换、状态栏单位切换、自定义基准值，以及 hover 悬停预览。
+      <br><br>
+      <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/dot-ts.svg" width="11" height="11" alt="TypeScript" /> TypeScript
+      &nbsp;&nbsp;★&nbsp;1
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=4" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=4" width="100%" alt="Audio-Conversion" />
-      </picture>
+      <a href="https://github.com/shifaJiang/Audio-Conversion"><strong>Audio-Conversion</strong></a>
+      <br><br>
+      暂无描述
+      <br><br>
+      <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/dot-js.svg" width="11" height="11" alt="JavaScript" /> JavaScript
     </td>
   </tr>
 </table>
