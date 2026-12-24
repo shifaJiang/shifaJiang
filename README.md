@@ -9,9 +9,6 @@
     <img src="https://img.shields.io/github/followers/shifaJiang?label=Followers&style=flat-square&color=5865F2" alt="GitHub Followers" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=shifaJiang&label=VIEWS&color=5865F2&style=flat-square" alt="Profile Views" />
-  <a href="mailto:a3025363852@outlook.com">
-    <img src="https://img.shields.io/badge/Email-a3025363852%40outlook.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 </div>
@@ -22,7 +19,7 @@
 - 💻 主要技术栈：**C# / .NET (WinForms)**、**TypeScript / Vue 3 / Electron**、**Python**。
 - 🧩 做过 VS Code 插件、桌面自动化应用与音视频处理小工具，持续打磨自己的开源项目。
 - 🔧 业余喜欢车机改装、硬件 DIY 与逆向分析，享受把软件和硬件打通的过程。
-- 📫 邮箱：[a3025363852@outlook.com](mailto:a3025363852@outlook.com)（也欢迎通过 GitHub Issues 交流）。
+- 📫 交流：欢迎通过 GitHub Issues 与我联系。
 
 <!--
   如需补充博客 / B站 / 推特等社交徽章，可在顶部徽章区添加，例如：
