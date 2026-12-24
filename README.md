@@ -4,13 +4,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=5865F2&center=true&width=480&height=50&lines=Hello,+World!" alt="Typing SVG" />
 </a>
 
-<p>
-  <a href="https://github.com/shifaJiang?tab=followers">
-    <img src="https://img.shields.io/github/followers/shifaJiang?label=Followers&style=flat-square&color=5865F2" alt="GitHub Followers" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=shifaJiang&label=VIEWS&color=5865F2&style=flat-square" alt="Profile Views" />
-</p>
-
 </div>
 
 ## 👨‍💻 关于我
