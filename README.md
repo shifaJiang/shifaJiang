@@ -60,39 +60,31 @@
 
 ## 🚀 代表项目
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/shifaJiang/ms-rewards-automator">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&description_lines_count=2&v=9" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" width="100%" alt="ms-rewards-automator" />
-      </picture>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/shifaJiang/px-unit-converter">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&description_lines_count=2&v=9" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" width="100%" alt="px-unit-converter" />
-      </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/shifaJiang/Audio-Conversion">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&description_lines_count=2&v=9" />
-        <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" />
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&description_lines_count=2&v=9" width="100%" alt="Audio-Conversion" />
-      </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/shifaJiang/ms-rewards-automator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&border_radius=10&description_lines_count=2&v=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" width="49%" alt="ms-rewards-automator" />
+    </picture>
+  </a>
+  <a href="https://github.com/shifaJiang/px-unit-converter">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&border_radius=10&description_lines_count=2&v=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" width="49%" alt="px-unit-converter" />
+    </picture>
+  </a>
+</p>
+<p>
+  <a href="https://github.com/shifaJiang/Audio-Conversion">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&border_radius=10&description_lines_count=2&v=10" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" />
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&border_radius=10&description_lines_count=2&v=10" width="49%" alt="Audio-Conversion" />
+    </picture>
+  </a>
+</p>
 
 ---
 
@@ -149,6 +141,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3ECFF,100:F6D6E6&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=30&fontAlign=50&fontAlignY=72&desc=Hope%20your%20code%20is%20bug-free&descSize=16&descAlignY=42&fontColor=1F2328" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=30&fontAlign=50&fontAlignY=72&desc=Hope%20your%20code%20is%20bug-free&descSize=16&descAlignY=42&animation=twinkling" width="100%" alt="footer" />
 
 </div>
