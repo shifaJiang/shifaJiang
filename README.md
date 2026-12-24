@@ -149,6 +149,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=30&fontAlign=50&fontAlignY=72&desc=Hope%20your%20code%20is%20bug-free&descSize=16&descAlignY=42&animation=twinkling" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E3ECFF,100:F6D6E6&height=120&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=30&fontAlign=50&fontAlignY=72&desc=Hope%20your%20code%20is%20bug-free&descSize=16&descAlignY=42&fontColor=1F2328" width="100%" alt="footer" />
 
 </div>
