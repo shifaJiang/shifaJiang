@@ -55,6 +55,32 @@
 
 ---
 
+## 🚀 代表项目
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=ms-rewards-automator&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" width="400" alt="ms-rewards-automator" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=px-unit-converter&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" width="400" alt="px-unit-converter" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=shifaJiang&repo=Audio-Conversion&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=2" width="400" alt="Audio-Conversion" />
+</picture>
+
+</div>
+
+---
+
 ## 🛠 技术栈
 
 <div align="center">
