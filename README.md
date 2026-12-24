@@ -6,24 +6,19 @@
 
 </div>
 
-## 👨‍💻 关于我
+<div align="center">
 
-<table>
-<tr>
-<td>
+  <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/about.png" width="280" alt="about illustration" />
+
+</div>
+
+## 👨‍💻 关于我
 
 嗨，你好，我是 shifaJiang，一名 **AI 全栈开发工程师**。
 
 &emsp;&emsp;热爱编程、数码与读书，也热爱计算机和 IT 互联网事业，希望成为一名优秀的 AI 全栈开发者。
 
 &emsp;&emsp;我们正在让这个世界变得更加美好，通过代码的重复使用和延展构建完美体系。
-
-</td>
-<td width="280" align="center">
-  <img src="https://raw.githubusercontent.com/shifaJiang/shifaJiang/main/assets/about.png" width="260" alt="about illustration" />
-</td>
-</tr>
-</table>
 
 ---
 
