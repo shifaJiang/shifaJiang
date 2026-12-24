@@ -31,15 +31,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&v=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=6" />
-  <img src="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&v=6" width="450" alt="GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&icon_color=a5b4fc&border_color=30363d&locale=zh-tw&v=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&locale=zh-tw&v=8" />
+  <img src="https://github-readme-stats.vercel.app/api?username=shifaJiang&show_icons=true&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&icon_color=5865F2&border_color=d0d7de&locale=zh-tw&v=8" width="450" alt="GitHub Stats" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&border_color=30363d&v=6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&border_color=d0d7de&v=6" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&border_color=d0d7de&v=6" width="360" alt="Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&text_color=e6edf3&title_color=a5b4fc&border_color=30363d&locale=zh-tw&v=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&border_color=d0d7de&locale=zh-tw&v=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shifaJiang&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&text_color=1f2328&title_color=5865F2&border_color=d0d7de&locale=zh-tw&v=8" width="360" alt="Top Languages" />
 </picture>
 
 <br/>
